@@ -4,10 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Laxmi Gupta - Portfolio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <title>Laxmi Gupta - Portfolio | Data Analyst & Web Developer</title>
+    <meta name="description" content="Personal Portfolio of Laxmi Gupta - Data Analyst, Machine Learning & Frontend Web Developer. Explore projects, dashboards, and certifications.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
-        
         * {
             margin: 0;
             padding: 0;
@@ -19,9 +19,9 @@
             color: white;
             font-family: 'Poppins', sans-serif;
             overflow-x: hidden;
+            line-height: 1.6;
         }
 
-        
         nav {
             display: flex;
             justify-content: space-between;
@@ -29,6 +29,10 @@
             height: 80px;
             background-color: rgb(1, 1, 37);
             padding: 0 5%;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
         }
 
         nav ul {
@@ -51,9 +55,9 @@
         .left {
             font-size: 1.5rem;
             font-weight: bold;
+            color: rgb(180, 136, 220);
         }
 
-        
         .firstSection {
             display: flex;
             justify-content: space-between;
@@ -64,187 +68,359 @@
         }
 
         .leftSection {
-            font-size: 2.8rem;
             width: 55%;
+            font-size: 2.5rem;
+            font-weight: 600;
         }
 
-        
+        .leftSection .purple {
+            color: rgb(180, 136, 220);
+        }
+
+        #element {
+            color: rgb(0, 210, 255);
+            font-weight: 700;
+        }
+
         .leftSection .btn-container {
             margin-top: 25px;
         }
 
+        .resume-btn {
+            display: inline-block;
+            padding: 12px 28px;
+            background: linear-gradient(135deg, rgb(180, 136, 220), rgb(130, 90, 190));
+            color: rgb(1, 1, 29);
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(180, 136, 220, 0.3);
+        }
+
+        .resume-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(180, 136, 220, 0.5);
+            color: white;
+        }
+
         .rightSection {
-            width: 40%;
+            width: 45%;
             display: flex;
-            justify-content: center;
-            gap: 20px;
+            justify-content: flex-end;
+            position: relative;
         }
 
         .rightSection img {
             max-width: 100%;
             height: auto;
-            max-height: 280px;
-            object-fit: contain;
+            border-radius: 12px;
         }
 
-        .purple,
-        #element {
-            color: rgb(180, 136, 220);
-        }
-
-        main hr {
-            border: 0;
-            background-color: rgb(184, 151, 214);
+        hr {
+            border: none;
+            background-color: rgba(184, 151, 214, 0.2);
             height: 1px;
-            margin: 40px auto;
+            margin: 50px auto;
             width: 85vw;
         }
 
-        
-        .resume-btn {
-            display: inline-block;
-            padding: 12px 26px;
-            background-color: rgb(180, 136, 220);
-            color: rgb(1, 1, 29);
-            text-decoration: none;
-            border-radius: 6px;
-            font-weight: 600;
-            font-size: 1rem;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(180, 136, 220, 0.2);
-        }
-
-        .resume-btn:hover {
-            background-color: rgb(150, 105, 190);
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(180, 136, 220, 0.4);
-        }
-
-    
-        .secondSection {
+        .secondSection, .ThirdSection, .fourthSection, .fifthSection {
             max-width: 85vw;
             margin: auto;
             padding: 20px 0;
         }
 
-        .secondSection h1 {
+        h1 {
             font-size: 2.2rem;
-            margin-bottom: 20px;
+            margin-bottom: 25px;
+            color: rgb(180, 136, 220);
+            display: flex;
+            align-items: center;
+            gap: 12px;
         }
 
-        .secondSection .box {
+        h1 img {
+            width: 35px;
+            height: 35px;
+            object-fit: contain;
+        }
+
+        .secondSection .box p {
             font-size: 1.1rem;
-            color: rgb(238, 236, 239);
-            line-height: 1.7;
+            line-height: 1.8;
+            color: #d1d5db;
+            background-color: rgb(1, 1, 37);
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
         }
 
         /* --- Skills Section --- */
-        .ThirdSection {
-            max-width: 85vw;
-            margin: auto;
-            padding: 20px 0;
-        }
-
-        .ThirdSection h1 {
-            font-size: 2.2rem;
-            margin-bottom: 30px;
-        }
-
         .ThirdSection .box {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
             gap: 25px;
+            margin-top: 20px;
         }
 
-        .ThirdSection .Vertical {
-            background-color: rgb(1, 1, 45);
-            padding: 25px;
-            border-radius: 8px;
-            border-left: 4px solid rgb(180, 136, 220);
-            transition: transform 0.3s;
+        .Vertical {
+            background-color: rgb(1, 1, 37);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 12px;
+            padding: 25px 20px;
+            text-align: center;
+            transition: transform 0.3s ease, border-color 0.3s ease;
         }
 
-        .ThirdSection .Vertical:hover {
+        .Vertical:hover {
             transform: translateY(-5px);
+            border-color: rgb(180, 136, 220);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
         }
 
-        .image-top {
-            width: 40px;
+        .Vertical .image-top {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
             margin-bottom: 15px;
         }
 
         .Vertical-title {
             font-size: 1.2rem;
-            font-weight: bold;
+            font-weight: 600;
+            color: rgb(180, 136, 220);
             margin-bottom: 8px;
         }
 
         .Vertical-desc {
-            color: #b3b3b3;
             font-size: 0.95rem;
-            line-height: 1.4;
+            color: #9ca3af;
         }
 
-        
-        .fourthSection {
-            max-width: 85vw;
-            margin: auto;
-            padding: 20px 0;
+        /* --- Project Card Layout --- */
+        .project-card {
+            background-color: rgb(1, 1, 37);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 14px;
+            padding: 25px;
+            margin-bottom: 35px;
+            display: flex;
+            flex-direction: row;
+            gap: 30px;
+            align-items: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
         }
 
-        .fifthSection {
-            max-width: 85vw;
-            margin: auto;
-            padding: 20px 0;
+        .project-card:hover {
+            transform: translateY(-3px);
+            border-color: rgba(180, 136, 220, 0.6);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
         }
 
-        .fifthSection h1 {
-            font-size: 2.2rem;
-            margin-bottom: 20px;
+        .project-image-box {
+            flex: 0 0 35%;
+            max-width: 380px;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1.5px solid rgba(180, 136, 220, 0.4);
+            background: rgba(0, 0, 0, 0.3);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 15px;
         }
 
-        .first {
-            padding: 10px 0;
+        .project-feat-img {
+            max-width: 100%;
+            max-height: 200px;
+            height: auto;
+            display: block;
+            object-fit: contain;
+            border-radius: 6px;
         }
 
-        .first ul {
-            padding-left: 20px;
+        .project-content-box {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
         }
 
-        .first ul li {
-            margin-bottom: 10px;
-            font-size: 1.05rem;
+        .project-content-box h2 {
+            font-size: 1.4rem;
+            color: white;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
         }
 
-        
+        .project-badge {
+            font-size: 0.75rem;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .badge-featured {
+            background: rgba(0, 210, 255, 0.2);
+            color: #00d2ff;
+            border: 1px solid #00d2ff;
+        }
+
+        .badge-internship {
+            background: rgba(255, 170, 0, 0.2);
+            color: #ffaa00;
+            border: 1px solid #ffaa00;
+        }
+
+        .badge-sql {
+            background: rgba(0, 240, 144, 0.2);
+            color: #00f090;
+            border: 1px solid #00f090;
+        }
+
+        .tech-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 4px 0;
+        }
+
+        .tech-tag {
+            background: rgba(74, 74, 184, 0.25);
+            color: #a4b3f8;
+            border: 1px solid rgba(74, 74, 184, 0.5);
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .project-desc {
+            color: #d1d5db;
+            font-size: 0.98rem;
+            line-height: 1.6;
+        }
+
+        .project-btn-group {
+            display: flex;
+            gap: 12px;
+            margin-top: 10px;
+            flex-wrap: wrap;
+        }
+
+        .project-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 18px;
+            border-radius: 6px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .project-btn-live {
+            background: linear-gradient(135deg, #00d2ff, #00f090);
+            color: #050811;
+            box-shadow: 0 2px 10px rgba(0, 240, 144, 0.3);
+        }
+
+        .project-btn-live:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(0, 240, 144, 0.5);
+        }
+
+        .project-btn-github {
+            background: rgba(255, 255, 255, 0.08);
+            color: white;
+            border: 1px solid rgba(180, 136, 220, 0.5);
+        }
+
+        .project-btn-github:hover {
+            background: rgba(180, 136, 220, 0.25);
+            border-color: rgb(180, 136, 220);
+            transform: translateY(-2px);
+        }
+
+        /* --- Certifications Section --- */
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .cert-card {
+            background-color: rgb(1, 1, 37);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 10px;
+            padding: 16px 20px;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .cert-card:hover {
+            border-color: rgb(180, 136, 220);
+            transform: translateX(4px);
+            background: rgba(180, 136, 220, 0.05);
+        }
+
+        .cert-icon {
+            font-size: 1.3rem;
+            line-height: 1;
+            margin-top: 2px;
+        }
+
+        .cert-content h4 {
+            font-size: 1rem;
+            color: white;
+            font-weight: 600;
+            margin-bottom: 3px;
+        }
+
+        .cert-issuer {
+            font-size: 0.85rem;
+            color: rgb(0, 210, 255);
+            font-weight: 500;
+        }
+
+        /* --- Footer --- */
         footer {
             background-color: rgb(1, 1, 37);
-            padding: 50px 5% 20px 5%;
+            padding: 60px 5% 25px 5%;
             margin-top: 80px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
         }
 
         .footer-container {
             display: flex;
             justify-content: space-between;
             flex-wrap: wrap;
-            gap: 30px;
+            gap: 40px;
             max-width: 1200px;
             margin: 0 auto;
         }
 
         .footer-brand h1 {
             font-size: 1.8rem;
-            margin-bottom: 10px;
+            margin-bottom: 8px;
         }
 
         .footer-brand h4 {
-            color: #a0a0a0;
+            color: #9ca3af;
             font-weight: 400;
-        }
-
-        
-        .footer-brand .btn-container {
-            margin-top: 20px;
+            margin-bottom: 15px;
         }
 
         .footer-links h3,
@@ -266,7 +442,7 @@
 
         .footer-links ul li a,
         .footer-third ul li a {
-            color: white;
+            color: #d1d5db;
             text-decoration: none;
             font-size: 0.95rem;
             transition: color 0.2s;
@@ -286,7 +462,6 @@
             font-size: 0.9rem;
         }
 
-        
         @media (max-width: 968px) {
             .firstSection {
                 flex-direction: column-reverse;
@@ -302,6 +477,16 @@
             .rightSection {
                 width: 100%;
                 justify-content: center;
+            }
+
+            .project-card {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .project-image-box {
+                width: 100%;
+                max-width: 100%;
             }
         }
 
@@ -326,6 +511,10 @@
             .footer-brand h1 {
                 font-size: 1.5rem;
             }
+
+            .cert-grid {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
 </head>
@@ -345,123 +534,316 @@
             </div>
         </nav>
     </header>
+
     <main>
+        <!-- Hero Section -->
         <section class="firstSection">
             <div class="leftSection">
                 Hi, My name is <span class="purple">Laxmi Gupta</span>
                 <div>and I am a passionate</div>
                 <span id="element"></span>
                 <div class="btn-container">
-                    <a href="Laxmi_Gupta_CV.pdf" download="Laxmi_Gupta_CV.pdf" class="resume-btn">Download Resume</a>
+                    <a href="laxmi_Resume.pdf" download="Laxmi_Gupta_Resume.pdf" class="resume-btn">&#128196; Download Resume</a>
                 </div>
             </div>
             <div class="rightSection">
                 <img src="Analytics.png" alt="Analytics Visual">
-                <img src="bg1.png" alt="Background Element">
             </div>
         </section>
         <hr>
 
+        <!-- About Me Section -->
         <section class="secondSection" id="about">
-            <h1>About Me <img src="a2.png" alt=""></h1>
+            <h1>About Me <img src="a2.png" alt="About Icon"></h1>
             <div class="box">
-                <p>"Hi, I'm Laxmi Gupta, and I'm pursuing a Computer Science & Engineering undergraduate degree.
-                    I specialize in frontend web development and data analytics, blending creativity with logic to solve
-                    real-world problems.
-                    With a solid foundation in programming languages like Python and Java, alongside core web
-                    technologies like HTML, CSS, and JavaScript,
-                    I enjoy building responsive and interactive user interfaces. Additionally, my interest in Data
-                    Analytics and Power BI allows me to
-                    transform raw data into dynamic, meaningful visual stories and dashboards. I am always eager to
-                    learn, innovate, and contribute to impactful technological solutions."</p>
+                <p>Hi, I'm <strong>Laxmi Gupta</strong>, a Computer Science & Engineering undergraduate passionate about the convergence of <strong>Data Analytics</strong>, <strong>Machine Learning</strong>, and <strong>Interactive Web Development</strong>. I specialize in turning complex, messy datasets into clean, actionable insights using Python, Power BI, and SQL, while also architecting responsive, high-performance web applications using modern JavaScript. From engineering AI-powered accident detection systems to building predictive sales analytics dashboards during industry internships, I strive to develop technology solutions that create real-world impact.</p>
             </div>
         </section>
         <hr>
 
+        <!-- Skills Section -->
         <section class="ThirdSection" id="skills">
-            <h1>Skills <img src="s1.png" alt=""></h1>
+            <h1>Skills <img src="s1.png" alt="Skills Icon"></h1>
             <div class="box">
                 <div class="Vertical">
                     <img class="image-top" src="bg1.png" alt="Web Dev Icon">
                     <div class="Vertical-title">Web Development</div>
-                    <div class="Vertical-desc">HTML5, CSS3, JavaScript.</div>
+                    <div class="Vertical-desc">HTML5, CSS3, JavaScript (ES6+), PWA, Web APIs.</div>
                 </div>
                 <div class="Vertical">
                     <img class="image-top" src="a1.png" alt="Data Analytics Icon">
-                    <div class="Vertical-title">Data Analytics & DB</div>
-                    <div class="Vertical-desc">Power BI, MySQL, Power Query, DAX.</div>
+                    <div class="Vertical-title">Data Analytics & BI</div>
+                    <div class="Vertical-desc">Power BI, MySQL, Power Query, DAX, Excel.</div>
                 </div>
                 <div class="Vertical">
                     <img class="image-top" src="p2.png" alt="Programming Icon">
-                    <div class="Vertical-title">Programming</div>
-                    <div class="Vertical-desc">Python, Java, C, C++.</div>
+                    <div class="Vertical-title">Programming & ML</div>
+                    <div class="Vertical-desc">Python (Pandas, Scikit-learn, Prophet), Java, C.</div>
                 </div>
                 <div class="Vertical">
                     <img class="image-top" src="t1.png" alt="Tools Icon">
                     <div class="Vertical-title">Tools & Platforms</div>
-                    <div class="Vertical-desc">Git & GitHub, VS Code.</div>
+                    <div class="Vertical-desc">Git & GitHub, VS Code, Jupyter, Streamlit.</div>
                 </div>
                 <div class="Vertical">
                     <img class="image-top" src="d1.png" alt="CS Concepts Icon">
                     <div class="Vertical-title">Core CS Concepts</div>
-                    <div class="Vertical-desc">DSA, OOPs, DBMS, Operating Systems.</div>
+                    <div class="Vertical-desc">Data Structures & Algorithms, OOPs, DBMS, OS.</div>
                 </div>
             </div>
         </section>
         <hr>
-        
+
+        <!-- Projects Section -->
         <section class="fourthSection" id="projects">
-            <h1>Projects <img src="p1.png" alt=""></h1>
-            <br>
-            <h2>Project 1: Personal Portfolio Website (Ongoing)</h2><br>
-            <div>
-                Tech Stack: HTML5, CSS3, JavaScript
-                <br>
-                Description: A custom-built digital space designed to showcase my journey,
-                project repository, and technical skill set. I engineered this site with a
-                heavy emphasis on responsive UI layout styling to ensure a seamless viewer
-                experience across mobile, tablet, and desktop screens. Implemented custom JavaScript
-                to handle interactive elements and smooth transition animations.
-            </div><br><br>
-            <h2>Project 2: Data Analysis & Interactive Dashboards</h2><br>
-            <div>
-                Tech Stack: Microsoft Power BI, Power Query, DAX, Excel<br>
-                Description: Transformed raw, disorganized datasets into actionable corporate insights.
-                Using Power Query, I handled comprehensive data extraction, cleaning, and transformation
-                pipelines. Leveraging DAX formulas, I engineered complex data models and metrics to construct
-                dynamic, multi-view visual reports that dramatically improve tracking efficiency and decision-making
-                workflows.
+            <h1>Projects & Experience <img src="p1.png" alt="Projects Icon"></h1>
+
+            <!-- Project 1: ResQAI -->
+            <div class="project-card">
+                <div class="project-image-box">
+                    <img src="resqai.png" class="project-feat-img" alt="ResQAI Icon">
+                </div>
+                <div class="project-content-box">
+                    <h2>ResQAI — AI-Powered Accident Detection & Emergency Response System <span class="project-badge badge-featured">Featured Project</span></h2>
+                    <div class="tech-tags">
+                        <span class="tech-tag">JavaScript (ES6+)</span>
+                        <span class="tech-tag">PWA</span>
+                        <span class="tech-tag">Web Motion API</span>
+                        <span class="tech-tag">Web Audio API</span>
+                        <span class="tech-tag">Leaflet.js</span>
+                        <span class="tech-tag">OpenStreetMap</span>
+                    </div>
+                    <div class="project-desc">
+                        A life-saving, zero-cost Progressive Web App (PWA) transforming any smartphone into an intelligent crash and fall detector using real-time kinematic sensor telemetry. Evaluates 3-axis accelerometer G-force, gyroscope angular velocity, and shock jerk rates (da/dt) with smart false-alarm filtering (phone drops vs. actual collisions). Features a 15-second emergency countdown HUD with synthesized audio sirens, automated GPS dispatch to a 5-contact emergency network via WhatsApp/SMS, live hospital/police radar, and an offline-ready digital Medical ID.
+                    </div>
+                    <div class="project-btn-group">
+                        <a href="https://laxmi19-creator.github.io/ResQAI/" target="_blank" class="project-btn project-btn-live">&#127760; Live Demo</a>
+                        <a href="https://github.com/Laxmi19-creator/ResQAI" target="_blank" class="project-btn project-btn-github">&#128187; GitHub Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2: Amdocs Neural Retail Analytics -->
+            <div class="project-card">
+                <div class="project-image-box">
+                    <img src="Analytics.png" class="project-feat-img" alt="Amdocs Neural Retail Analytics">
+                </div>
+                <div class="project-content-box">
+                    <h2>Neural Retail Analytics — Machine Learning & Forecasting <span class="project-badge badge-internship">Amdocs Internship</span></h2>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Scikit-learn</span>
+                        <span class="tech-tag">Facebook Prophet</span>
+                        <span class="tech-tag">Streamlit</span>
+                        <span class="tech-tag">Pandas</span>
+                        <span class="tech-tag">Seaborn</span>
+                    </div>
+                    <div class="project-desc">
+                        End-to-end data science and machine learning retail analytics system completed during the Amdocs virtual internship. Executed data preprocessing and exploratory data analysis (EDA) on transactional datasets. Implemented K-Means clustering algorithms for automated customer segmentation and deployed Facebook Prophet time-series models for sales forecasting. Built an interactive Streamlit web application providing actionable business intelligence.
+                    </div>
+                    <div class="project-btn-group">
+                        <a href="https://github.com/Laxmi19-creator/Amdox_Neural_Retail_Internship" target="_blank" class="project-btn project-btn-github">&#128187; GitHub Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3: Cognifyz Restaurant Data Analysis -->
+            <div class="project-card">
+                <div class="project-image-box">
+                    <img src="d1.png" class="project-feat-img" alt="Cognifyz Restaurant Data Analytics">
+                </div>
+                <div class="project-content-box">
+                    <h2>Restaurant Business Analytics & Predictive Insights <span class="project-badge badge-internship">Cognifyz Internship</span></h2>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Exploratory Data Analysis (EDA)</span>
+                        <span class="tech-tag">Pandas</span>
+                        <span class="tech-tag">Matplotlib</span>
+                        <span class="tech-tag">Seaborn</span>
+                        <span class="tech-tag">Jupyter</span>
+                    </div>
+                    <div class="project-desc">
+                        Comprehensive 3-level data analytics and business intelligence project conducted during the Cognifyz Technologies internship. Explored large-scale restaurant datasets, analyzing rating distributions, price tiering, top cuisines, and the financial impact of online deliveries and table booking services. Developed predictive models on consumer preferences and generated high-impact visual analytical reports.
+                    </div>
+                    <div class="project-btn-group">
+                        <a href="https://github.com/Laxmi19-creator/Cognifyz-Restaurant-Data-Analysis" target="_blank" class="project-btn project-btn-github">&#128187; GitHub Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4: ApexPlanet Data Analytics -->
+            <div class="project-card">
+                <div class="project-image-box">
+                    <img src="a1.png" class="project-feat-img" alt="ApexPlanet Data Analytics Dashboard">
+                </div>
+                <div class="project-content-box">
+                    <h2>Supermarket Sales Analytics & Interactive Power BI Dashboard <span class="project-badge badge-internship">ApexPlanet Internship</span></h2>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Power BI</span>
+                        <span class="tech-tag">Python (Plotly & Seaborn)</span>
+                        <span class="tech-tag">Power Query</span>
+                        <span class="tech-tag">DAX</span>
+                        <span class="tech-tag">Excel</span>
+                    </div>
+                    <div class="project-desc">
+                        Corporate business intelligence reporting project completed during the ApexPlanet Software internship. Conducted statistical data exploration in Python, analyzing monthly revenue trends, product line profitability, and correlation heatmaps. Engineered custom DAX measures, KPIs, and multi-filter slicers in Power BI to monitor Total Sales, Gross Margin, and customer payment methods across branch locations.
+                    </div>
+                    <div class="project-btn-group">
+                        <a href="https://github.com/Laxmi19-creator/Apex_Planet_Task3" target="_blank" class="project-btn project-btn-github">&#128187; GitHub Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 5: Pizza Sales SQL Report -->
+            <div class="project-card">
+                <div class="project-image-box">
+                    <img src="d2.png" class="project-feat-img" alt="Pizza Sales SQL Analysis">
+                </div>
+                <div class="project-content-box">
+                    <h2>Pizza Sales Report Database Analysis <span class="project-badge badge-sql">SQL Analytics</span></h2>
+                    <div class="tech-tags">
+                        <span class="tech-tag">SQL (MySQL / MS SQL Server)</span>
+                        <span class="tech-tag">Relational Database</span>
+                        <span class="tech-tag">KPI Analysis</span>
+                        <span class="tech-tag">Data Aggregation</span>
+                    </div>
+                    <div class="project-desc">
+                        Database analytics project evaluating core retail business KPIs for pizza sales operations. Authored complex SQL queries to extract critical performance metrics, including total revenue, average order value, total pizzas sold, peak ordering hours, and monthly sales trends. Identified top and bottom-selling product categories to optimize inventory planning and pricing strategy.
+                    </div>
+                    <div class="project-btn-group">
+                        <a href="https://github.com/Laxmi19-creator/Pizzas_Sales_SQL_Report" target="_blank" class="project-btn project-btn-github">&#128187; GitHub Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 6: Personal Portfolio Website -->
+            <div class="project-card">
+                <div class="project-content-box">
+                    <h2>Personal Portfolio Website</h2>
+                    <div class="tech-tags">
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">Typed.js</span>
+                    </div>
+                    <div class="project-desc">
+                        Custom-engineered digital space designed to showcase technical skills, data analytics dashboards, machine learning models, and professional internships. Emphasizes clean dark-mode UI design, mobile responsiveness, and interactive animations.
+                    </div>
+                    <div class="project-btn-group">
+                        <a href="https://github.com/Laxmi19-creator" target="_blank" class="project-btn project-btn-github">&#128187; GitHub Profile</a>
+                    </div>
+                </div>
             </div>
         </section>
         <hr>
-        
+
+        <!-- Certifications Section -->
         <section class="fifthSection" id="certifications">
-            <h1>Certifications <img src="c2.png" alt=""></h1><br>
-            <div class="first">
-                <ul>
-                    <li>Gen AI Powered Data Analysis (TATA)</li>
-                    <li>Data Visualisation (TATA)</li>
-                    <li>Exploring Artificial Intelligence (IBM)</li>
-                    <li>Digital Data Gathering, Analysis and Presentation (IBM)</li>
-                    <li>Power BI Intern (Cognifyz)</li>
-                    <li>Web Development (Apex Planet)</li>
-                    <li>Frontend Development-HTML (Great Learning)</li>
-                    <li>TCS ion Career edge (TCS ion)</li>
-                    <li>C Programming (RCPL)</li>
-                    <li>Python Programming (RCPL)</li>
-                    <li>Java Programming (RCPL)</li>
-                </ul>
+            <h1>Certifications & Internships <img src="c2.png" alt="Certifications Icon"></h1>
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <div class="cert-icon">&#127891;</div>
+                    <div class="cert-content">
+                        <h4>Data Science & Neural Retail Analytics Virtual Internship</h4>
+                        <div class="cert-issuer">Amdocs</div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">&#127891;</div>
+                    <div class="cert-content">
+                        <h4>Data Analysis Internship</h4>
+                        <div class="cert-issuer">Cognifyz Technologies</div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">&#127891;</div>
+                    <div class="cert-content">
+                        <h4>Power BI Virtual Internship</h4>
+                        <div class="cert-issuer">Cognifyz Technologies</div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">&#127891;</div>
+                    <div class="cert-content">
+                        <h4>Data Analytics using Python Internship</h4>
+                        <div class="cert-issuer">ApexPlanet Software Pvt. Ltd.</div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">&#127891;</div>
+                    <div class="cert-content">
+                        <h4>Web Development Internship</h4>
+                        <div class="cert-issuer">Apex Planet</div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">&#128220;</div>
+                    <div class="cert-content">
+                        <h4>Gen AI Powered Data Analysis</h4>
+                        <div class="cert-issuer">TATA</div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">&#128220;</div>
+                    <div class="cert-content">
+                        <h4>Data Visualisation: Empowering Business with Effective Insights</h4>
+                        <div class="cert-issuer">TATA</div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">&#128220;</div>
+                    <div class="cert-content">
+                        <h4>Exploring Artificial Intelligence</h4>
+                        <div class="cert-issuer">IBM</div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">&#128220;</div>
+                    <div class="cert-content">
+                        <h4>Digital Data Gathering, Analysis and Presentation</h4>
+                        <div class="cert-issuer">IBM</div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">&#128220;</div>
+                    <div class="cert-content">
+                        <h4>Python for Data Analysis</h4>
+                        <div class="cert-issuer">Simplilearn SkillUp</div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">&#128220;</div>
+                    <div class="cert-content">
+                        <h4>Frontend Development (HTML/CSS)</h4>
+                        <div class="cert-issuer">Great Learning</div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">&#128220;</div>
+                    <div class="cert-content">
+                        <h4>Career Edge - Young Professional</h4>
+                        <div class="cert-issuer">TCS iON</div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">&#128220;</div>
+                    <div class="cert-content">
+                        <h4>Programming Certifications in C, Python & Java</h4>
+                        <div class="cert-issuer">RCPL</div>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
 
+    <!-- Footer -->
     <footer id="contact">
         <div class="footer-container">
             <div class="footer-brand">
-                <h1>Contact Me <img src="c3.png" alt=""></h1>
-                <h4>Laxmi's Portfolio</h4>
+                <h1>Contact Me <img src="c3.png" alt="Contact Icon"></h1>
+                <h4>Laxmi's Portfolio | Data Analyst & Web Developer</h4>
                 <div class="btn-container">
-                    <a href="Laxmi_Gupta_CV.pdf" download="Laxmi_Gupta_CV.pdf" class="resume-btn">Download Resume</a>
+                    <a href="laxmi_Resume.pdf" download="Laxmi_Gupta_Resume.pdf" class="resume-btn">&#128196; Download Resume</a>
                 </div>
             </div>
 
@@ -478,22 +860,23 @@
             <div class="footer-third">
                 <h3>Connect</h3>
                 <ul>
-                    <li><a href="https://www.linkedin.com/in/laxmi-gupta-8ab430298" target="_blank">LinkedIn</a></li>
-                    <li><a href="https://github.com/Laxmi19-creator" target="_blank">GitHub</a></li>
-                    <li><a href="mailto:guptalaxmi9616@gmail.com">Gmail</a></li>
-                    <li><a href="#">&#128222; +91 9628849320</a></li>
+                    <li><a href="https://www.linkedin.com/in/laxmi-gupta-8ab430298" target="_blank">&#128101; LinkedIn</a></li>
+                    <li><a href="https://github.com/Laxmi19-creator" target="_blank">&#128187; GitHub</a></li>
+                    <li><a href="mailto:guptalaxmi9616@gmail.com">&#9993; Gmail</a></li>
+                    <li><a href="tel:+919628849320">&#128222; +91 9628849320</a></li>
                 </ul>
             </div>
         </div>
         <div class="footer-rights">
-            &copy; Laxmi'sportfolio.com | All rights reserved
+            &copy; Laxmi's Portfolio | All rights reserved
         </div>
     </footer>
 
+    <!-- Typed.js Script -->
     <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
     <script>
         var typed = new Typed('#element', {
-            strings: ['Data Analyst', 'Web Developer', 'AI Explorer'],
+            strings: ['Data Analyst', 'Machine Learning Explorer', 'Frontend Web Developer'],
             typeSpeed: 50,
             backSpeed: 30,
             loop: true
